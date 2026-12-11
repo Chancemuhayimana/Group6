@@ -1,0 +1,26 @@
+BACKUP AND RESTORE COMMANDS (Windows PowerShell, XAMPP). Replace the folder paths with your own.
+
+1. FULL BACKUP (logical)
+   cd C:\xampp\mysql\bin
+   .\mysqldump -u root --single-transaction --routines --result-file="D:/backups/library_dw_full.sql" library_dw
+   (Use --result-file. The > operator in PowerShell saves the file in a format that breaks the restore.)
+
+2. RESTORE TEST (into a separate test database)
+   In phpMyAdmin SQL tab:   CREATE DATABASE library_dw_restore_test CHARACTER SET utf8mb4;
+   In PowerShell:
+   Measure-Command { .\mysql -u root library_dw_restore_test -e "source D:/backups/library_dw_full.sql" }
+   Compare row counts of the three fact tables with the original, then:
+   DROP DATABASE library_dw_restore_test;
+
+3. REAL RESTORE (after a failure; this replaces the damaged database)
+   .\mysql -u root -e "DROP DATABASE IF EXISTS library_dw; CREATE DATABASE library_dw CHARACTER SET utf8mb4;"
+   .\mysql -u root library_dw -e "source D:/backups/library_dw_full.sql"
+   Then run rbac_setup.sql again (users and roles live in the mysql system database, not in this backup).
+
+4. DIFFERENTIAL / INCREMENTAL (production; needs mariabackup or binary logging)
+   Differential: mariabackup --backup --incremental-basedir=<last full backup folder> --target-dir=<new folder>
+   Incremental:  enable log_bin in my.ini, copy the binary log files daily, replay with mysqlbinlog.
+   These are described in the plan; only the full backup and restore were tested in the project.
+
+5. SAFE SHUTDOWN
+   Always click Stop next to MySQL in the XAMPP Control Panel before closing XAMPP or shutting down Windows.

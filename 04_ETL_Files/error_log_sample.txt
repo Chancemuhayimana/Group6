@@ -1,0 +1,35 @@
+# SAMPLE of etl_error_log (synthetic practice data). Columns: source_table | record_id | error_type | error_message
+
+## EXACT_DUPLICATE (sample rows)
+book_transactions | 1014 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+book_transactions | 1046 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+book_transactions | 1111 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+book_transactions | 1127 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+book_transactions | 1166 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+book_transactions | 1206 | EXACT_DUPLICATE | TransactionID appears more than once; kept first
+
+## LOGICAL_DUPLICATE (sample rows)
+book_transactions | 2207 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+book_transactions | 2508 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+book_transactions | 2777 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+book_transactions | 2813 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+book_transactions | 3983 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+book_transactions | 4134 | LOGICAL_DUPLICATE | Same student, book and checkout date; removed
+
+## NEAR_DUPLICATE (sample rows)
+room_bookings | 7301 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+room_bookings | 7302 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+room_bookings | 7303 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+room_bookings | 7304 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+room_bookings | 7305 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+room_bookings | 7306 | NEAR_DUPLICATE | Same room, date, slot, student, duration and purpose; removed
+
+## MISSING_DEPARTMENT (sample rows)
+book_transactions | 1022 | MISSING_DEPARTMENT | Filled from student_master
+book_transactions | 1049 | MISSING_DEPARTMENT | Filled from student_master
+book_transactions | 1130 | MISSING_DEPARTMENT | Filled from student_master
+book_transactions | 1184 | MISSING_DEPARTMENT | Filled from student_master
+book_transactions | 1197 | MISSING_DEPARTMENT | Filled from student_master
+book_transactions | 1198 | MISSING_DEPARTMENT | Filled from student_master
+
+# Replace this file with a real export: SELECT * FROM etl_error_log LIMIT 50; (phpMyAdmin > Export > CSV)

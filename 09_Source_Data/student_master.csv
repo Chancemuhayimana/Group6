@@ -1,0 +1,401 @@
+StudentID,Department,Level
+STU-2024-001,Engineering,Undergraduate
+STU-2024-002,Law,Graduate
+STU-2024-003,Education,Undergraduate
+STU-2024-004,Health Sciences,Undergraduate
+STU-2024-005,Computer Science,Undergraduate
+STU-2024-006,Computer Science,Undergraduate
+STU-2024-007,Computer Science,Undergraduate
+STU-2024-008,Agriculture,Graduate
+STU-2024-009,Health Sciences,Undergraduate
+STU-2024-010,Health Sciences,Graduate
+STU-2024-011,Computer Science,Graduate
+STU-2024-012,Law,Undergraduate
+STU-2024-013,Agriculture,Graduate
+STU-2024-014,Computer Science,Graduate
+STU-2024-015,Computer Science,Undergraduate
+STU-2024-016,Computer Science,Undergraduate
+STU-2024-017,Engineering,Undergraduate
+STU-2024-018,Business,Undergraduate
+STU-2024-019,Business,Undergraduate
+STU-2024-020,Engineering,Graduate
+STU-2024-021,Health Sciences,Undergraduate
+STU-2024-022,Computer Science,Undergraduate
+STU-2024-023,Engineering,Undergraduate
+STU-2024-024,Engineering,Graduate
+STU-2024-025,Business,Undergraduate
+STU-2024-026,Education,Undergraduate
+STU-2024-027,Computer Science,Graduate
+STU-2024-028,Business,Graduate
+STU-2024-029,Health Sciences,Undergraduate
+STU-2024-030,Computer Science,Undergraduate
+STU-2024-031,Health Sciences,Undergraduate
+STU-2024-032,Computer Science,Undergraduate
+STU-2024-033,Computer Science,Undergraduate
+STU-2024-034,Law,Undergraduate
+STU-2024-035,Law,Undergraduate
+STU-2024-036,Education,Undergraduate
+STU-2024-037,Engineering,Undergraduate
+STU-2024-038,Computer Science,Undergraduate
+STU-2024-039,Health Sciences,Undergraduate
+STU-2024-040,Business,Undergraduate
+STU-2024-041,Computer Science,Undergraduate
+STU-2024-042,Business,Graduate
+STU-2024-043,Computer Science,Undergraduate
+STU-2024-044,Agriculture,Undergraduate
+STU-2024-045,Engineering,Graduate
+STU-2024-046,Health Sciences,Undergraduate
+STU-2024-047,Engineering,Graduate
+STU-2024-048,Business,Undergraduate
+STU-2024-049,Business,Undergraduate
+STU-2024-050,Computer Science,Undergraduate
+STU-2024-051,Law,Undergraduate
+STU-2024-052,Education,Graduate
+STU-2024-053,Law,Undergraduate
+STU-2024-054,Agriculture,Undergraduate
+STU-2024-055,Health Sciences,Undergraduate
+STU-2024-056,Law,Undergraduate
+STU-2024-057,Computer Science,Graduate
+STU-2024-058,Computer Science,Undergraduate
+STU-2024-059,Computer Science,Graduate
+STU-2024-060,Engineering,Undergraduate
+STU-2024-061,Engineering,Undergraduate
+STU-2024-062,Engineering,Undergraduate
+STU-2024-063,Education,Undergraduate
+STU-2024-064,Engineering,Undergraduate
+STU-2024-065,Engineering,Undergraduate
+STU-2024-066,Business,Undergraduate
+STU-2024-067,Computer Science,Undergraduate
+STU-2024-068,Education,Graduate
+STU-2024-069,Computer Science,Undergraduate
+STU-2024-070,Law,Undergraduate
+STU-2024-071,Education,Graduate
+STU-2024-072,Computer Science,Undergraduate
+STU-2024-073,Computer Science,Undergraduate
+STU-2024-074,Education,Undergraduate
+STU-2024-075,Health Sciences,Undergraduate
+STU-2024-076,Health Sciences,Undergraduate
+STU-2024-077,Education,Undergraduate
+STU-2024-078,Computer Science,Undergraduate
+STU-2024-079,Engineering,Undergraduate
+STU-2024-080,Computer Science,Undergraduate
+STU-2024-081,Agriculture,Undergraduate
+STU-2024-082,Health Sciences,Undergraduate
+STU-2024-083,Engineering,Undergraduate
+STU-2024-084,Computer Science,Undergraduate
+STU-2024-085,Engineering,Undergraduate
+STU-2024-086,Engineering,Graduate
+STU-2024-087,Health Sciences,Undergraduate
+STU-2024-088,Health Sciences,Undergraduate
+STU-2024-089,Agriculture,Graduate
+STU-2024-090,Business,Graduate
+STU-2024-091,Computer Science,Graduate
+STU-2024-092,Health Sciences,Undergraduate
+STU-2024-093,Education,Undergraduate
+STU-2024-094,Business,Undergraduate
+STU-2024-095,Education,Graduate
+STU-2024-096,Business,Undergraduate
+STU-2024-097,Business,Undergraduate
+STU-2024-098,Business,Undergraduate
+STU-2024-099,Computer Science,Undergraduate
+STU-2024-100,Computer Science,Undergraduate
+STU-2024-101,Computer Science,Graduate
+STU-2024-102,Health Sciences,Undergraduate
+STU-2024-103,Engineering,Undergraduate
+STU-2024-104,Business,Undergraduate
+STU-2024-105,Agriculture,Undergraduate
+STU-2024-106,Engineering,Undergraduate
+STU-2024-107,Engineering,Graduate
+STU-2024-108,Education,Undergraduate
+STU-2024-109,Engineering,Undergraduate
+STU-2024-110,Computer Science,Undergraduate
+STU-2024-111,Engineering,Undergraduate
+STU-2024-112,Computer Science,Undergraduate
+STU-2024-113,Law,Undergraduate
+STU-2024-114,Education,Graduate
+STU-2024-115,Health Sciences,Undergraduate
+STU-2024-116,Agriculture,Undergraduate
+STU-2024-117,Education,Undergraduate
+STU-2024-118,Computer Science,Undergraduate
+STU-2024-119,Agriculture,Undergraduate
+STU-2024-120,Business,Graduate
+STU-2024-121,Education,Undergraduate
+STU-2024-122,Agriculture,Undergraduate
+STU-2024-123,Engineering,Undergraduate
+STU-2024-124,Computer Science,Undergraduate
+STU-2024-125,Engineering,Graduate
+STU-2024-126,Business,Undergraduate
+STU-2024-127,Education,Graduate
+STU-2024-128,Agriculture,Undergraduate
+STU-2024-129,Computer Science,Undergraduate
+STU-2024-130,Business,Undergraduate
+STU-2024-131,Engineering,Undergraduate
+STU-2024-132,Engineering,Graduate
+STU-2024-133,Computer Science,Undergraduate
+STU-2024-134,Engineering,Undergraduate
+STU-2024-135,Law,Graduate
+STU-2024-136,Engineering,Undergraduate
+STU-2024-137,Business,Graduate
+STU-2024-138,Health Sciences,Undergraduate
+STU-2024-139,Engineering,Undergraduate
+STU-2024-140,Law,Graduate
+STU-2024-141,Law,Undergraduate
+STU-2024-142,Engineering,Undergraduate
+STU-2024-143,Business,Undergraduate
+STU-2024-144,Engineering,Undergraduate
+STU-2024-145,Engineering,Undergraduate
+STU-2024-146,Computer Science,Graduate
+STU-2024-147,Health Sciences,Undergraduate
+STU-2024-148,Business,Undergraduate
+STU-2024-149,Computer Science,Graduate
+STU-2024-150,Engineering,Undergraduate
+STU-2024-151,Agriculture,Undergraduate
+STU-2024-152,Engineering,Undergraduate
+STU-2024-153,Computer Science,Undergraduate
+STU-2024-154,Business,Undergraduate
+STU-2024-155,Law,Graduate
+STU-2024-156,Engineering,Undergraduate
+STU-2024-157,Health Sciences,Undergraduate
+STU-2024-158,Education,Undergraduate
+STU-2024-159,Engineering,Undergraduate
+STU-2024-160,Health Sciences,Undergraduate
+STU-2024-161,Engineering,Graduate
+STU-2024-162,Health Sciences,Undergraduate
+STU-2024-163,Health Sciences,Undergraduate
+STU-2024-164,Business,Undergraduate
+STU-2024-165,Computer Science,Undergraduate
+STU-2024-166,Agriculture,Graduate
+STU-2024-167,Engineering,Undergraduate
+STU-2024-168,Computer Science,Undergraduate
+STU-2024-169,Computer Science,Graduate
+STU-2024-170,Health Sciences,Graduate
+STU-2024-171,Health Sciences,Undergraduate
+STU-2024-172,Computer Science,Undergraduate
+STU-2024-173,Business,Undergraduate
+STU-2024-174,Engineering,Undergraduate
+STU-2024-175,Health Sciences,Undergraduate
+STU-2024-176,Computer Science,Graduate
+STU-2024-177,Health Sciences,Graduate
+STU-2024-178,Engineering,Undergraduate
+STU-2024-179,Law,Undergraduate
+STU-2024-180,Computer Science,Undergraduate
+STU-2024-181,Engineering,Undergraduate
+STU-2024-182,Computer Science,Undergraduate
+STU-2024-183,Law,Undergraduate
+STU-2024-184,Agriculture,Graduate
+STU-2024-185,Engineering,Undergraduate
+STU-2024-186,Health Sciences,Undergraduate
+STU-2024-187,Education,Undergraduate
+STU-2024-188,Business,Undergraduate
+STU-2024-189,Business,Graduate
+STU-2024-190,Engineering,Undergraduate
+STU-2024-191,Computer Science,Undergraduate
+STU-2024-192,Agriculture,Undergraduate
+STU-2024-193,Agriculture,Undergraduate
+STU-2024-194,Health Sciences,Undergraduate
+STU-2024-195,Engineering,Undergraduate
+STU-2024-196,Engineering,Undergraduate
+STU-2024-197,Health Sciences,Undergraduate
+STU-2024-198,Agriculture,Graduate
+STU-2024-199,Agriculture,Undergraduate
+STU-2024-200,Education,Undergraduate
+STU-2024-201,Health Sciences,Undergraduate
+STU-2024-202,Computer Science,Undergraduate
+STU-2024-203,Computer Science,Undergraduate
+STU-2024-204,Agriculture,Graduate
+STU-2024-205,Health Sciences,Undergraduate
+STU-2024-206,Computer Science,Graduate
+STU-2024-207,Computer Science,Undergraduate
+STU-2024-208,Health Sciences,Graduate
+STU-2024-209,Computer Science,Undergraduate
+STU-2024-210,Computer Science,Undergraduate
+STU-2024-211,Business,Undergraduate
+STU-2024-212,Health Sciences,Undergraduate
+STU-2024-213,Health Sciences,Undergraduate
+STU-2024-214,Engineering,Undergraduate
+STU-2024-215,Health Sciences,Undergraduate
+STU-2024-216,Engineering,Undergraduate
+STU-2024-217,Engineering,Undergraduate
+STU-2024-218,Education,Undergraduate
+STU-2024-219,Health Sciences,Graduate
+STU-2024-220,Agriculture,Undergraduate
+STU-2024-221,Health Sciences,Undergraduate
+STU-2024-222,Business,Undergraduate
+STU-2024-223,Computer Science,Undergraduate
+STU-2024-224,Engineering,Undergraduate
+STU-2024-225,Engineering,Graduate
+STU-2024-226,Engineering,Undergraduate
+STU-2024-227,Law,Undergraduate
+STU-2024-228,Engineering,Undergraduate
+STU-2024-229,Agriculture,Graduate
+STU-2024-230,Health Sciences,Undergraduate
+STU-2024-231,Education,Graduate
+STU-2024-232,Business,Graduate
+STU-2024-233,Business,Undergraduate
+STU-2024-234,Business,Undergraduate
+STU-2024-235,Computer Science,Undergraduate
+STU-2024-236,Health Sciences,Graduate
+STU-2024-237,Engineering,Undergraduate
+STU-2024-238,Computer Science,Undergraduate
+STU-2024-239,Health Sciences,Undergraduate
+STU-2024-240,Computer Science,Undergraduate
+STU-2024-241,Law,Undergraduate
+STU-2024-242,Law,Undergraduate
+STU-2024-243,Agriculture,Undergraduate
+STU-2024-244,Engineering,Undergraduate
+STU-2024-245,Computer Science,Graduate
+STU-2024-246,Law,Undergraduate
+STU-2024-247,Business,Undergraduate
+STU-2024-248,Law,Undergraduate
+STU-2024-249,Law,Undergraduate
+STU-2024-250,Agriculture,Undergraduate
+STU-2024-251,Engineering,Undergraduate
+STU-2024-252,Engineering,Undergraduate
+STU-2024-253,Agriculture,Graduate
+STU-2024-254,Engineering,Undergraduate
+STU-2024-255,Computer Science,Undergraduate
+STU-2024-256,Business,Undergraduate
+STU-2024-257,Law,Graduate
+STU-2024-258,Health Sciences,Graduate
+STU-2024-259,Business,Undergraduate
+STU-2024-260,Computer Science,Undergraduate
+STU-2024-261,Health Sciences,Undergraduate
+STU-2024-262,Law,Undergraduate
+STU-2024-263,Computer Science,Undergraduate
+STU-2024-264,Business,Graduate
+STU-2024-265,Agriculture,Undergraduate
+STU-2024-266,Education,Undergraduate
+STU-2024-267,Health Sciences,Undergraduate
+STU-2024-268,Health Sciences,Undergraduate
+STU-2024-269,Engineering,Undergraduate
+STU-2024-270,Engineering,Graduate
+STU-2024-271,Education,Undergraduate
+STU-2024-272,Education,Undergraduate
+STU-2024-273,Agriculture,Undergraduate
+STU-2024-274,Agriculture,Undergraduate
+STU-2024-275,Business,Graduate
+STU-2024-276,Business,Graduate
+STU-2024-277,Education,Graduate
+STU-2024-278,Health Sciences,Undergraduate
+STU-2024-279,Health Sciences,Undergraduate
+STU-2024-280,Education,Undergraduate
+STU-2024-281,Agriculture,Undergraduate
+STU-2024-282,Engineering,Graduate
+STU-2024-283,Engineering,Undergraduate
+STU-2024-284,Computer Science,Undergraduate
+STU-2024-285,Business,Undergraduate
+STU-2024-286,Computer Science,Undergraduate
+STU-2024-287,Business,Undergraduate
+STU-2024-288,Business,Graduate
+STU-2024-289,Engineering,Undergraduate
+STU-2024-290,Health Sciences,Undergraduate
+STU-2024-291,Computer Science,Graduate
+STU-2024-292,Computer Science,Undergraduate
+STU-2024-293,Education,Undergraduate
+STU-2024-294,Engineering,Undergraduate
+STU-2024-295,Computer Science,Undergraduate
+STU-2024-296,Business,Undergraduate
+STU-2024-297,Education,Undergraduate
+STU-2024-298,Computer Science,Graduate
+STU-2024-299,Health Sciences,Graduate
+STU-2024-300,Computer Science,Undergraduate
+STU-2024-301,Computer Science,Undergraduate
+STU-2024-302,Business,Undergraduate
+STU-2024-303,Business,Undergraduate
+STU-2024-304,Health Sciences,Undergraduate
+STU-2024-305,Health Sciences,Graduate
+STU-2024-306,Law,Graduate
+STU-2024-307,Business,Undergraduate
+STU-2024-308,Engineering,Undergraduate
+STU-2024-309,Education,Undergraduate
+STU-2024-310,Engineering,Undergraduate
+STU-2024-311,Business,Undergraduate
+STU-2024-312,Computer Science,Graduate
+STU-2024-313,Computer Science,Undergraduate
+STU-2024-314,Law,Graduate
+STU-2024-315,Agriculture,Undergraduate
+STU-2024-316,Health Sciences,Undergraduate
+STU-2024-317,Engineering,Undergraduate
+STU-2024-318,Computer Science,Undergraduate
+STU-2024-319,Computer Science,Graduate
+STU-2024-320,Engineering,Undergraduate
+STU-2024-321,Business,Undergraduate
+STU-2024-322,Health Sciences,Undergraduate
+STU-2024-323,Health Sciences,Undergraduate
+STU-2024-324,Engineering,Undergraduate
+STU-2024-325,Law,Graduate
+STU-2024-326,Education,Undergraduate
+STU-2024-327,Business,Undergraduate
+STU-2024-328,Health Sciences,Undergraduate
+STU-2024-329,Engineering,Undergraduate
+STU-2024-330,Engineering,Undergraduate
+STU-2024-331,Engineering,Undergraduate
+STU-2024-332,Education,Undergraduate
+STU-2024-333,Computer Science,Undergraduate
+STU-2024-334,Computer Science,Graduate
+STU-2024-335,Computer Science,Undergraduate
+STU-2024-336,Computer Science,Undergraduate
+STU-2024-337,Agriculture,Undergraduate
+STU-2024-338,Health Sciences,Undergraduate
+STU-2024-339,Business,Undergraduate
+STU-2024-340,Computer Science,Undergraduate
+STU-2024-341,Business,Undergraduate
+STU-2024-342,Business,Undergraduate
+STU-2024-343,Computer Science,Graduate
+STU-2024-344,Business,Graduate
+STU-2024-345,Engineering,Undergraduate
+STU-2024-346,Health Sciences,Undergraduate
+STU-2024-347,Health Sciences,Undergraduate
+STU-2024-348,Computer Science,Undergraduate
+STU-2024-349,Engineering,Undergraduate
+STU-2024-350,Health Sciences,Undergraduate
+STU-2024-351,Business,Undergraduate
+STU-2024-352,Agriculture,Undergraduate
+STU-2024-353,Health Sciences,Undergraduate
+STU-2024-354,Computer Science,Graduate
+STU-2024-355,Computer Science,Undergraduate
+STU-2024-356,Health Sciences,Graduate
+STU-2024-357,Computer Science,Undergraduate
+STU-2024-358,Business,Undergraduate
+STU-2024-359,Law,Graduate
+STU-2024-360,Business,Undergraduate
+STU-2024-361,Engineering,Undergraduate
+STU-2024-362,Health Sciences,Undergraduate
+STU-2024-363,Business,Undergraduate
+STU-2024-364,Business,Undergraduate
+STU-2024-365,Law,Undergraduate
+STU-2024-366,Engineering,Undergraduate
+STU-2024-367,Law,Undergraduate
+STU-2024-368,Agriculture,Undergraduate
+STU-2024-369,Computer Science,Graduate
+STU-2024-370,Computer Science,Undergraduate
+STU-2024-371,Computer Science,Undergraduate
+STU-2024-372,Computer Science,Undergraduate
+STU-2024-373,Computer Science,Undergraduate
+STU-2024-374,Health Sciences,Undergraduate
+STU-2024-375,Computer Science,Undergraduate
+STU-2024-376,Engineering,Graduate
+STU-2024-377,Agriculture,Undergraduate
+STU-2024-378,Computer Science,Undergraduate
+STU-2024-379,Education,Undergraduate
+STU-2024-380,Engineering,Undergraduate
+STU-2024-381,Computer Science,Undergraduate
+STU-2024-382,Health Sciences,Undergraduate
+STU-2024-383,Health Sciences,Undergraduate
+STU-2024-384,Agriculture,Undergraduate
+STU-2024-385,Education,Undergraduate
+STU-2024-386,Education,Undergraduate
+STU-2024-387,Engineering,Graduate
+STU-2024-388,Computer Science,Undergraduate
+STU-2024-389,Education,Undergraduate
+STU-2024-390,Education,Undergraduate
+STU-2024-391,Law,Undergraduate
+STU-2024-392,Engineering,Undergraduate
+STU-2024-393,Engineering,Undergraduate
+STU-2024-394,Education,Undergraduate
+STU-2024-395,Engineering,Graduate
+STU-2024-396,Law,Undergraduate
+STU-2024-397,Agriculture,Undergraduate
+STU-2024-398,Business,Undergraduate
+STU-2024-399,Education,Undergraduate
+STU-2024-400,Education,Undergraduate
